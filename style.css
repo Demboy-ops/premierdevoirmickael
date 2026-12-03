@@ -1,0 +1,240 @@
+/* Réglages généraux */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #252525;
+}
+
+
+/* Présentation */
+
+header {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("banniere.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.texte-presentation h1 {
+    margin: 0;
+    font-size: 40px;
+    color: white;
+}
+
+.texte-presentation h3 {
+    margin: 5px 0 15px 0;
+    color: white;
+}
+
+.texte-presentation p {
+    margin: 0;
+    max-width: 650px;
+
+    color: white;
+    line-height: 1.6;
+}
+.presentation {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+/* Cercle avec le M */
+
+.photo-profil {
+    width: 110px;
+    height: 110px;
+    min-width: 110px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 4px solid white;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Texte de présentation */
+
+.texte-presentation h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.texte-presentation h3 {
+    margin: 5px 0 15px 0;
+    color: #168aad;
+}
+
+.texte-presentation p {
+    margin: 0;
+    max-width: 650px;
+
+    color: white;
+    line-height: 1.6;
+}
+
+
+/* Contenu principal */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+
+/* Chaque catégorie */
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+
+    padding-bottom: 12px;
+
+    font-size: 22px;
+
+    border-bottom: 2px solid #168aad;
+}
+
+
+/* Grille contenant les projets */
+
+.grille {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+/* Carte d'un projet */
+
+.carte {
+    display: block;
+
+    min-height: 170px;
+
+    padding: 22px;
+
+    background-color: white;
+
+    border: 1px solid #e1e5e9;
+    border-radius: 10px;
+
+    color: #252525;
+    text-decoration: none;
+
+    transition: 0.2s;
+}
+
+
+/* Effet quand la souris passe sur une carte */
+
+.carte:hover {
+    transform: translateY(-4px);
+
+    border-color: #168aad;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Technologie : HTML, CSS, SQL... */
+
+.carte .langage {
+    margin: 0 0 12px 0;
+
+    color: #168aad;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+/* Nom du projet */
+
+.carte h3 {
+    margin: 0 0 12px 0;
+
+    color: #252525;
+
+    font-size: 18px;
+}
+
+
+/* Description du projet */
+
+.carte p {
+    margin: 0;
+
+    color: #707070;
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* Pied de page */
+
+footer {
+    padding: 25px;
+
+    background-color: #1d3445;
+    color: white;
+
+    text-align: center;
+}
+
+
+/* Adaptation pour les tablettes */
+
+@media (max-width: 850px) {
+
+    .grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Adaptation pour les téléphones */
+
+@media (max-width: 600px) {
+
+    .presentation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .texte-presentation h1 {
+        font-size: 32px;
+    }
+
+    .grille {
+        grid-template-columns: 1fr;
+    }
+
+}
